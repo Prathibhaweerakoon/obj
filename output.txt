@@ -1,0 +1,6 @@
+ RT area =   6.00000000    
+ RT perimeter =   12.0000000    
+ Rect area =   6.00000000    
+ Rect perimeter =   10.0000000    
+ Triangle area =   6.00000000    
+ Triangle perimeter =   12.0000000    
